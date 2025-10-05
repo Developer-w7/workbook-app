@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Counter Snapshot Matches 1`] = `
+<div>
+  <h1>
+    Helloo, 
+    !
+  </h1>
+  <p>
+    This is a test component.
+  </p>
+</div>
+`;
